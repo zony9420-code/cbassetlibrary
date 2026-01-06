@@ -1,0 +1,15 @@
+{
+  "name": "my-asset-library",
+  "version": "1.0.0",
+  "description": "本地 3D 资源管理库（带密码 & 权限控制）",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron-forge start",
+    "package": "electron-forge package",
+    "make": "electron-forge make"
+  },
+  "devDependencies": {
+    "electron-prebuilt-compile": "28.3.3"
+  },
+  "dependencies": {}
+}
