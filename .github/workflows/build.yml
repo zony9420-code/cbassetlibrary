@@ -19,10 +19,14 @@ jobs:
       - name: Install Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 18
 
       - name: Install dependencies
         run: npm install
+
+      - name: Install Electron Forge makers
+        run: |
+          npm install --save-dev @electron-forge/maker-squirrel @electron-forge/maker-dmg @electron-forge/maker-zip
 
       - name: Build/release (Windows)
         if: runner.os == 'Windows'
